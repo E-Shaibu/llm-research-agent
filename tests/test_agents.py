@@ -1,3 +1,9 @@
+"""
+Unit tests for the Planner Agent.
+
+These tests verify that the planning component correctly
+generates structured search queries.
+"""
 from agents.planner import create_plan
 
 

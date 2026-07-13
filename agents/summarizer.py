@@ -1,4 +1,13 @@
 def summarize(papers):
+    """
+    Generates a Markdown report from retrieved papers.
+
+    Args:
+        papers (list): Academic papers retrieved by the Retriever Agent.
+
+    Returns:
+        str: Formatted research summary.
+    """
 
     if not papers:
         return "No papers were found."
