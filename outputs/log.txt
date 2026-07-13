@@ -1,0 +1,4 @@
+with open("outputs/log.txt", "w") as f:
+    f.write(f"Topic: {topic}\n")
+    f.write(f"Queries: {plan['queries']}\n")
+    f.write(f"Papers Retrieved: {len(all_papers)}")
